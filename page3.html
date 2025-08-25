@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Career Growth Initiatives | Government of India</title>
+     <link href="../bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+    <style>
+        :root {
+            --primary-color: #0f2e54;
+            --secondary-color: #cdd26b;
+            --accent-color: #2e7d32;
+            --light-bg: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), #0d3a6d);
+            color: rgb(241, 240, 245);
+            padding: 4rem 0;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 700px;
+            background:  linear-gradient(rgba(64, 82, 100, 0.9), rgba(44, 62, 80, 0.8)),  
+            url('../section_clg/images/c4.jpeg');
+            background-size: cover;
+            background-position: bottom;
+        }
+        
+        .initiative-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .initiative-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(243,168,0,0.1), rgba(26,78,142,0.1));
+            border-left: 4px solid var(--secondary-color);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 25px 0;
+        }
+        
+        .suggestion-card {
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        .suggestion-card:hover {
+            border-color: var(--primary-color);
+            background-color: rgba(26,78,142,0.03);
+        }
+        
+        .badge-custom {
+            background-color: var(--accent-color);
+            font-weight: 500;
+            padding: 0.5em 0.8em;
+        }
+        
+        .stats-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .stats-label {
+            font-size: 1rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, var(--primary-color), #0d3a6d);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 4rem;
+        }
+        
+        .nav-pills .nav-link.active {
+            background-color: var(--secondary-color);
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .nav-pills .nav-link {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container position-relative">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold">Government Initiatives for Student Career Growth</h1>
+                    <p class="lead">Empowering India's youth through education, skill development, and employment opportunities</p>
+                    <div class="d-flex gap-2 mt-4">
+                        <span class="badge bg-light text-dark fs-6 p-2">Scholarships</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Skill Development</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Job Portals</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Startup Support</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center d-none d-md-block">
+                    <i class="bi bi-mortarboard-fill" style="font-size: 8rem; opacity: 0.8;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Quick Stats -->
+        <section class="mb-5">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stats-number">50M+</div>
+                    <div class="stats-label">Students Benefited</div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stats-number">120+</div>
+                    <div class="stats-label">Initiatives</div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stats-number">₹8,000Cr</div>
+                    <div class="stats-label">Annual Funding</div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stats-number">98%</div>
+                    <div class="stats-label">Coverage</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <section class="mb-5">
+            <ul class="nav nav-pills justify-content-center mb-4" id="initiativesTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="current-tab" data-bs-toggle="pill" data-bs-target="#current" type="button" role="tab">Current Initiatives</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="suggestions-tab" data-bs-toggle="pill" data-bs-target="#suggestions" type="button" role="tab">Future Suggestions</button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="initiativesTabContent">
+                <!-- Current Initiatives Tab -->
+                <div class="tab-pane fade show active" id="current" role="tabpanel">
+                    <div class="highlight-box">
+                        <h3 class="mb-3"><i class="bi bi-info-circle me-2"></i>The Government's Role</h3>
+                        <p>The Government plays a key role in shaping the future of students by supporting them in education, skill-building, employment opportunities, entrepreneurship, and financial needs.</p>
+                    </div>
+                    
+                    <!-- Initiatives Cards -->
+                    <div class="row g-4 mb-5">
+                        <!-- Scholarship Card -->
+                        <div class="col-lg-3 col-md-6">
+                            <div class="initiative-card card h-100">
+                                <div class="card-body p-4">
+                                    <div class="card-icon">
+                                        <i class="bi bi-award"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-3">Scholarship Schemes</h5>
+                                    <p class="card-text">Financial support for students from all backgrounds to continue education without monetary worries.</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>National Scholarship Portal (NSP)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>Post-Matric Scholarships
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>Central Sector Scholarship
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer bg-transparent border-0">
+                                    <span class="badge-custom badge rounded-pill">Education Support</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill Development Card -->
+                        <div class="col-lg-3 col-md-6">
+                            <div class="initiative-card card h-100">
+                                <div class="card-body p-4">
+                                    <div class="card-icon">
+                                        <i class="bi bi-tools"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-3">Skill Development</h5>
+                                    <p class="card-text">Programs to make students job-ready with industry-relevant skills.</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>PMKVY (Free skill training)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>DDU-GKY (Rural skill development)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>National Apprenticeship Scheme
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer bg-transparent border-0">
+                                    <span class="badge-custom badge rounded-pill">Job Readiness</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Job Portals Card -->
+                        <div class="col-lg-3 col-md-6">
+                            <div class="initiative-card card h-100">
+                                <div class="card-body p-4">
+                                    <div class="card-icon">
+                                        <i class="bi bi-briefcase"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-3">Job Portals & Guidance</h5>
+                                    <p class="card-text">Platforms connecting students with employment opportunities and career advice.</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>National Career Service (NCS)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>Yuva Portal
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>AICTE Internship Portal
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer bg-transparent border-0">
+                                    <span class="badge-custom badge rounded-pill">Employment</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Online Learning Card -->
+                        <div class="col-lg-3 col-md-6">
+                            <div class="initiative-card card h-100">
+                                <div class="card-body p-4">
+                                    <div class="card-icon">
+                                        <i class="bi bi-laptop"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-3">Online Learning Platforms</h5>
+                                    <p class="card-text">Access to quality education anytime, anywhere through digital platforms.</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>SWAYAM (Top university courses)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>DIKSHA (School learning)
+                                        </li>
+                                        <li class="list-group-item border-0 px-0 py-1">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>PM eVIDYA (Remote education)
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer bg-transparent border-0">
+                                    <span class="badge-custom badge rounded-pill">Digital Education</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional Initiatives -->
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-lightbulb me-2 text-warning"></i>Startup & Innovation</h5>
+                                    <p class="card-text">Support for young entrepreneurs to create jobs and drive innovation.</p>
+                                    <ul>
+                                        <li>Startup India: Funding & mentorship</li>
+                                        <li>Atal Innovation Mission: School labs</li>
+                                        <li>MSME schemes for student entrepreneurs</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-globe me-2 text-info"></i>Global Exposure</h5>
+                                    <p class="card-text">Programs to give students international experience and perspective.</p>
+                                    <ul>
+                                        <li>AICTE Internships with companies</li>
+                                        <li>Google/AWS partnerships for tech training</li>
+                                        <li>Industry exposure programs</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-wifi me-2 text-primary"></i>Digital Infrastructure</h5>
+                                    <p class="card-text">Ensuring all students have access to digital learning resources.</p>
+                                    <ul>
+                                        <li>Digital India Mission: Campus Wi-Fi</li>
+                                        <li>PM eVIDYA TV & Radio for remote areas</li>
+                                        <li>Smart classrooms & online tools</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Suggestions Tab -->
+                <div class="tab-pane fade" id="suggestions" role="tabpanel">
+                    <div class="highlight-box">
+                        <h3 class="mb-3"><i class="bi bi-lightbulb me-2"></i>Future Development Areas</h3>
+                        <p>While many schemes exist, these additional initiatives could further enhance student career growth and opportunities.</p>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <!-- Personalized Guidance -->
+                        <div class="col-md-6">
+                            <div class="suggestion-card card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-person-badge me-2 text-primary"></i>Personalized Career Guidance</h5>
+                                    <p class="card-text">Appoint certified career counselors in every institution to help students explore diverse career paths beyond traditional options.</p>
+                                    <div class="mt-3">
+                                        <span class="badge bg-light text-dark me-2">AI-based aptitude tests</span>
+                                        <span class="badge bg-light text-dark me-2">One-on-one counseling</span>
+                                        <span class="badge bg-light text-dark">Goal mapping from age 15+</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Global Exposure -->
+                        <div class="col-md-6">
+                            <div class="suggestion-card card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-airplane me-2 text-info"></i>Global Exposure Programs</h5>
+                                    <p class="card-text">Government-funded study-abroad exchanges and international internships to build global competencies.</p>
+                                    <div class="mt-3">
+                                        <span class="badge bg-light text-dark me-2">Foreign university internships</span>
+                                        <span class="badge bg-light text-dark me-2">Startup exchange programs</span>
+                                        <span class="badge bg-light text-dark">Cultural immersion</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Public Sector Internships -->
+                        <div class="col-md-6">
+                            <div class="suggestion-card card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-building me-2 text-success"></i>Public Sector Internships</h5>
+                                    <p class="card-text">Government departments offering real-time project internships to provide practical public sector experience.</p>
+                                    <div class="mt-3">
+                                        <span class="badge bg-light text-dark me-2">Railways projects</span>
+                                        <span class="badge bg-light text-dark me-2">Health initiatives</span>
+                                        <span class="badge bg-light text-dark">Agriculture programs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Free Coaching -->
+                        <div class="col-md-6">
+                            <div class="suggestion-card card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold"><i class="bi bi-journal-bookmark me-2 text-danger"></i>Free Competitive Exam Coaching</h5>
+                                    <p class="card-text">Nationally available online and offline coaching for government exams with quality tutors to level the playing field.</p>
+                                    <div class="mt-3">
+                                        <span class="badge bg-light text-dark me-2">UPSC preparation</span>
+                                        <span class="badge bg-light text-dark me-2">Banking exams</span>
+                                        <span class="badge bg-light text-dark">State PSC tests</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Additional Suggestions -->
+                        <div class="col-12 mt-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="suggestion-card card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title fw-bold"><i class="bi bi-patch-check me-2 text-primary"></i>National Internship Guarantee</h6>
+                                            <p class="card-text small">Assure every final-year student one real-world internship opportunity before graduation.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="suggestion-card card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title fw-bold"><i class="bi bi-credit-card me-2 text-success"></i>Startup Credit Cards</h6>
+                                            <p class="card-text small">Micro-loans (₹50K-₹2L) for student entrepreneurs with government guarantees.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="suggestion-card card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title fw-bold"><i class="bi bi-heart-pulse me-2 text-danger"></i>Mental Health Programs</h6>
+                                            <p class="card-text small">Mandatory sessions on stress management during placement and exam seasons.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Impact Section -->
+        <section class="mb-5">
+            <h3 class="section-title">Impact of Government Initiatives</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-success"><i class="bi bi-graph-up me-2"></i>Positive Outcomes</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                    <div>Significant reduction in student dropout rates</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                    <div>Increased enrollment in higher education</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                    <div>Improved employability of graduates</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                    <div>Rise in student entrepreneurship</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary"><i class="bi bi-bullseye me-2"></i>Future Goals</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-arrow-right-circle-fill text-primary me-2 mt-1"></i>
+                                    <div>100% digital access for all educational institutions</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-arrow-right-circle-fill text-primary me-2 mt-1"></i>
+                                    <div>Industry-aligned curriculum in all courses</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-arrow-right-circle-fill text-primary me-2 mt-1"></i>
+                                    <div>Career counseling in every school and college</div>
+                                </li>
+                                <li class="list-group-item d-flex border-0">
+                                    <i class="bi bi-arrow-right-circle-fill text-primary me-2 mt-1"></i>
+                                    <div>Global opportunities for 10% of students</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- modal -->
+    <div class="text-center">
+     <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@getbootstrap">Any Queries?</button>
+  </div>
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Query Info </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label"> Name:</label>
+            <input type="text" class="form-control" >
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">mobileno:</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Enquiry about:</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Email:</label>
+            <input type="text" class="form-control" id="recipient-name">
+          </div>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Description:</label>
+            <textarea class="form-control" id="message-text"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UnifyED - Education & Career Resources</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        .hover-effect {
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .hover-effect:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        /* Navbar styling */
+        .navbar {
+            background-color: #2E3339;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+        }
+        
+        .navbar-brand span {
+            color: #0d6efd;
+        }
+        
+        .nav-link {
+            color: rgba(255,255,255,0.8);
+            font-weight: 500;
+            margin: 0 10px;
+            position: relative;
+        }
+        
+        .nav-link:hover {
+            color: white;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #0d6efd;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.1);
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .about-wrapper {
+            max-width: 100%;
+            margin: 50px auto;
+            background-color: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin: 0;
+        }
+
+        .about-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            text-align: center;
+            color: #08020b;
+            margin-bottom: 25px; 
+        }
+
+        .highlight {
+            color: #0d1169;
+            font-weight: 700;
+        }
+
+        .about-text {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #333;
+            text-align: justify;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            text-align: center;
+            color: #132ea6;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .about-title {
+                font-size: 2rem;
+            } 
+
+            .about-wrapper {
+                padding: 25px; 
+            }
+        }
+
+        /* Carousel Styling */
+        #studentCarousel {
+            margin-top: 0;
+        }
+        
+        .carousel-item {
+            height: 80vh;
+            min-height: 500px;
+            max-height: 800px;
+        }
+        
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .carousel-item {
+                height: 60vh;
+                min-height: 400px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .carousel-item {
+                height: 50vh;
+                min-height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand">
+                <span>Unify</span>ED
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="home">
+        <div id="studentCarousel" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#studentCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#studentCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#studentCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#studentCarousel" data-bs-slide-to="3"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../section_clg/images/one.png" class="d-block w-100" alt="Slide 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="../section_clg/images/two.png" class="d-block w-100" alt="Slide 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="../section_clg/images/three.png" class="d-block w-100" alt="Slide 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="../section_clg/images/four.png" class="d-block w-100" alt="Slide 4">
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#studentCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#studentCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- About us -->
+    <div id="About">
+        <div class="container">
+            <div class="about-wrapper">
+                <h1 class="text-center p-4 display-7 fw-bold m-0">About UnifyED</h1>
+                <p class="about-text">
+                    Education shapes futures — but is today's education system truly preparing students for the world beyond college? At <span class="highlight">UnifyED</span>, we believe there's a growing gap between how students are taught and what they need to thrive in real-life careers.
+                </p>
+                <p class="about-text">
+                    <span class="highlight">UnifyED</span> is built around a simple idea: students deserve an education that does more than deliver theory. They need experiences that are practical, updated, and aligned with the fast-changing demands of the industry. That means rethinking how teaching happens inside classrooms — moving beyond textbooks to methods that spark curiosity, creativity, and critical thinking.
+                </p>
+                <p class="about-text">
+                    But learning doesn't stop with academics. Many students step out of college unsure of their career path, unaware of opportunities, or lacking the guidance they need. <span class="highlight">UnifyED</span> looks closely at these moments of confusion and explores how better support, mentorship, and exposure can create confident professionals.
+                </p>
+                <p class="about-text">
+                    We also look at the bigger picture — how governments, institutions, and even the job market itself influence a student's journey. From helpful schemes to missed chances, we study the ecosystem that surrounds education and career development.
+                </p>
+                <p class="about-text">
+                    And then there's a silent struggle no one talks about — working in a job you don't enjoy, or feeling stuck in a career that doesn't fit. <span class="highlight">UnifyED</span> opens up this conversation too, offering fresh ideas, alternative paths, and ways for students to discover what truly excites them.
+                </p>
+                <p class="about-text">
+                    In short, <span class="highlight">UnifyED</span> is about making education meaningful again — not just for marks or degrees, but for life. We're here to connect learning with purpose, and help every student move forward with clarity and confidence.
+                </p>
+                <p class="tagline">"From classrooms to careers — UnifyED connects the dots."</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- section Content -->
+    <div class="container py-5" id="services">
+        <div class="text-center mb-5">
+            <h1 class="display-7 fw-bold">Education & Career Resources</h1>
+            <p class="lead text-muted">Explore our comprehensive support system for academic and professional growth</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Card 1: College Teaching Methodology -->
+            <div class="col-12 col-md-6 col-lg-3 hover-effect">
+                <div class="card h-100 border-0 rounded-3 overflow-hidden">
+                    <img src="../section_clg/images/1.avif" 
+                         class="card-img-top" alt="Teaching Methodology">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h3 class="card-title fw-bold fs-4 mb-0">Current Scenario Based Analytic</h3>
+                        </div>
+                        <p class="card-text text-muted mb-4">
+                            Adoption of Innovative Pedagogies in Modern Higher Education: Trends and Effectiveness
+                        </p>
+                        <a href="page1.html">
+                        <button class="btn btn-primary w-50 py-2 mt-3">
+                           Read More
+                        </button></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 2: Students Career Growth -->
+            <div class="col-12 col-md-6 col-lg-3 hover-effect">
+                <div class="card h-100 border-0 rounded-3 overflow-hidden">
+                    <img src="../section_clg/images/2.avif" 
+                         class="card-img-top" alt="Career Growth">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h3 class="card-title fw-bold fs-4">Students Career Growth</h3>
+                        </div>
+                        <p class="card-text text-muted mb-4">
+                            Career development strategies and professional growth opportunities for students at all levels.
+                        </p>
+                        <a href="page2.html">
+                        <button class="btn btn-primary w-50 py-2 mt-3">
+                          Read More
+                        </button></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 3: Government Schemes and Sponsors -->
+            <div class="col-12 col-md-6 col-lg-3 hover-effect">
+                <div class="card h-100 border-0 rounded-3 overflow-hidden">
+                    <img src="../section_clg/images/3.avif" 
+                         class="card-img-top" alt="Government Schemes">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h3 class="card-title fw-bold fs-4">Role Of Government</h3>
+                        </div>
+                        <p class="card-text text-muted mb-4">
+                            Government initiatives, scholarship programs, and sponsorship opportunities for students.
+                        </p>
+                        <a href="page3.html">
+                        <button class="btn btn-primary w-50 py-2 mt-5">
+                           Read More
+                        </button></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 4: Business Based on Career -->
+            <div class="col-12 col-md-6 col-lg-3 hover-effect">
+                <div class="card h-100 border-0 rounded-3 overflow-hidden">
+                    <img src="../section_clg/images/4.avif" 
+                         class="card-img-top" alt="Business Career">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h3 class="card-title fw-bold fs-4 mb-0">Job illness and Rectification</h3>
+                        </div>
+                        <p class="card-text text-muted mb-4">
+                            Addressing Job Market Misalignment: Career Challenges and Corrective Strategies Emerging from Higher Education
+                        </p>
+                        <a href="page4.html">
+                        <button class="btn btn-primary w-50 py-2">
+                           Read More
+                        </button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- banner section -->
+    <div>
+        <img src="../section_clg/images/b4.jpeg" alt="banner" width="100%" height="350px">
+    </div>
+
+    <!-- Contact Section -->
+    <section class="py-5" id="contact">
+        <div class="container">
+            <h2 class="text-center mb-5">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Get in touch</h4>
+                    <p>Have questions about our processes or services? Reach out to us.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> UnifyED@gmail.com</li>
+                        <li class="mb-2"><i class="bi bi-phone me-2"></i> +(91) 456-7890</li>
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> N0.1 Pt.Rajan road,KK Nagar,Chennai</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="3" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: #2E3339;">
+        <div class="container p-2 text-white">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="text-white">UnifyED</h5>
+                    <p>Enhancing teaching methods and student learning experiences through innovative approaches.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white">Home</a></li>
+                        <li><a href="#services" class="text-white">Services</a></li>
+                        <li><a href="#contact" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Connect With Us</h5>
+                    <a href="https://www.facebook.com/" class="text-white me-2"><i class="bi bi-facebook fs-4"></i></a>
+                    <a href="https://x.com/" class="text-white me-2"><i class="bi bi-twitter fs-4"></i></a>
+                    <a href="https://in.linkedin.com/" class="text-white me-2"><i class="bi bi-linkedin fs-4"></i></a>
+                    <a href="https://www.instagram.com/" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+                </div>
+            </div>
+            <hr class="mt-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 UnifyED. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current scenario based analytics: Pros & Cons</title>
+    <link href=" ../bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary:#173064;
+            --secondary:#173064;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color:#173064;
+            padding-top: 0;
+            
+        }
+        .methodology-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            border: none;
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+        }
+        
+        .methodology-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .card-header {
+            background: linear-gradient(to right, var(--secondary),#173064);
+            color: white;
+            font-weight: 600;
+            padding: 15px 20px;
+        }
+        
+        .pros-section {
+            background-color: rgba(46, 204, 113, 0.1);
+            border-left: 4px solid #2ecc71;
+        }
+        
+        .cons-section {
+            background-color: rgba(231, 76, 60, 0.1);
+            border-left: 4px solid #e74c3c;
+        }
+        
+        .feature-icon {
+            font-size: 1.2rem;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        
+        .pros-icon {
+            color: #27ae60;
+        }
+        
+        .cons-icon {
+            color: #c0392b;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 80px;
+            height: 2px;
+            background: var(--accent);
+        }
+        
+        .banner {
+            background: linear-gradient(rgba(64, 82, 100, 0.9), rgba(44, 62, 80, 0.8)), 
+                        url('../section_clg/images/c3.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            margin: 0;
+            text-align: center;
+            height: 500px;
+        }
+        
+        .methodology-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+        
+        .comparison-table th {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .comparison-table td:first-child {
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 50px;
+        }
+        
+        .stat-card {
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+        
+        .stat-card .card-body {
+            padding: 25px 20px;
+        }
+        
+        .stat-card i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+        
+        .stat-card .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .banner h1 {
+                font-size: 2rem;
+            }
+            
+            .banner p {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+
+    <!-- Banner Section -->
+    <div class="banner">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Current Scenario Based Analytic</h1>
+            <p class="lead">Examining the pros and cons of contemporary educational approaches for today's students</p>
+            <a href="#methodologies" class="btn btn-light btn-lg mt-3">Explore Methodologies</a>
+        </div>
+    </div>
+
+    <!-- Overview Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">The Evolution of Higher Education</h2>
+                    <p class="lead">Today's colleges and universities are rapidly adopting new teaching methodologies to meet the changing needs of students and employers. This comprehensive analysis examines the most significant educational approaches, their advantages, challenges, and practical implementations.</p>
+                    
+                    <div class="row mt-5">
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded h-100">
+                                <i class="bi bi-people-fill feature-icon text-primary"></i>
+                                <h5>Student-Centered</h5>
+                                <p>Modern methods focus on individual learning needs and career goals</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded h-100">
+                                <i class="bi bi-laptop feature-icon text-primary"></i>
+                                <h5>Technology-Enhanced</h5>
+                                <p>Digital tools enable personalized and flexible learning experiences</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded h-100">
+                                <i class="bi bi-briefcase feature-icon text-primary"></i>
+                                <h5>Career-Ready</h5>
+                                <p>Emphasis on practical skills and real-world application</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodologies Section -->
+    <section id="methodologies" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Educational Methodologies: Pros & Cons</h2>
+            
+            <div class="row">
+                <!-- Methodology 1: Blended Learning -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-laptop me-2"></i>
+                            <span>1. Blended Learning Approaches</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Combines traditional classroom experiences with online learning activities.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>Flexibility for students with work or family commitments</li>
+                                    <li>Flipped classroom encourages active learning</li>
+                                    <li>Students can learn at their own pace</li>
+                                    <li>Reduces physical classroom demands</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Students may struggle with self-discipline</li>
+                                    <li>Requires reliable internet access and devices</li>
+                                    <li>Reduced face-to-face interaction</li>
+                                    <li>Increased faculty workload for content creation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology 2: Technology-Driven Education -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-cpu me-2"></i>
+                            <span>2. Technology-Driven Education</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Uses digital tools to enhance teaching and learning experiences.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>24/7 access to course materials from any location</li>
+                                    <li>AI-powered tutoring personalizes education</li>
+                                    <li>Virtual labs provide hands-on experience</li>
+                                    <li>Streamlined assignment submission and grading</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Accessibility issues for students without devices</li>
+                                    <li>Technical glitches can disrupt learning</li>
+                                    <li>Concerns about data privacy and AI bias</li>
+                                    <li>Potential reduction in mentorship opportunities</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology 3: Competency-Based Education -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-graph-up me-2"></i>
+                            <span>3. Competency-Based Education (CBE)</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Focuses on skill mastery rather than time spent in class.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>Students progress based on skill mastery</li>
+                                    <li>Accelerated degree completion for fast learners</li>
+                                    <li>Aligns closely with employer needs</li>
+                                    <li>Reduces costs through flat-rate pricing</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Not all subjects are easily assessed through competencies</li>
+                                    <li>Students may fall behind without structured deadlines</li>
+                                    <li>Requires significant faculty training</li>
+                                    <li>Conflicts with traditional accreditation standards</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology 4: Experiential Learning -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            <span>4. Experiential & Project-Based Learning</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Learning through real-world experiences and applied projects.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>Makes students more job-ready with practical experience</li>
+                                    <li>Enhances critical thinking and problem-solving skills</li>
+                                    <li>Employers value graduates with hands-on experience</li>
+                                    <li>Builds professional networks and references</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Securing high-quality internships can be challenging</li>
+                                    <li>Students struggle to balance work and experiential requirements</li>
+                                    <li>Assessment can be subjective and inconsistent</li>
+                                    <li>Unpaid opportunities disadvantage low-income students</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology 5: Personalized Learning -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-person-badge me-2"></i>
+                            <span>5. Personalized & Adaptive Learning</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Customized educational experiences based on individual needs.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>Tailored learning paths improve outcomes</li>
+                                    <li>Adaptive software provides instant feedback</li>
+                                    <li>Especially helpful for students with learning differences</li>
+                                    <li>Identifies knowledge gaps for targeted improvement</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Requires significant resources to develop content</li>
+                                    <li>Students may feel isolated without group learning</li>
+                                    <li>Potential over-reliance on algorithmic decisions</li>
+                                    <li>Data privacy and security concerns</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology 6: Microcredentials -->
+                <div class="col-lg-6">
+                    <div class="methodology-card card">
+                        <div class="card-header d-flex align-items-center">
+                            <i class="bi bi-patch-check me-2"></i>
+                            <span>6. Microcredentials & Stackable Degrees</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Short-term certifications that build toward full degrees.</p>
+                            
+                            <div class="pros-section p-3 mb-3 rounded">
+                                <h5><i class="bi bi-check-circle-fill feature-icon pros-icon"></i> Advantages</h5>
+                                <ul>
+                                    <li>Gain job-specific skills quickly and affordably</li>
+                                    <li>Build toward a full degree over time</li>
+                                    <li>Employers appreciate focused qualifications</li>
+                                    <li>Enables mid-career professionals to upskill</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="cons-section p-3 rounded">
+                                <h5><i class="bi bi-exclamation-triangle-fill feature-icon cons-icon"></i> Challenges</h5>
+                                <ul>
+                                    <li>Some industries still prioritize traditional degrees</li>
+                                    <li>Low-quality online certificates may mislead students</li>
+                                    <li>Credit transfer complications between institutions</li>
+                                    <li>Limited financial aid eligibility</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Education Methodology Statistics</h2>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="stat-card card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-laptop text-primary"></i>
+                            <h3 class="stat-number">87%</h3>
+                            <p>of colleges now use blended learning approaches</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="stat-card card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-people-fill text-success"></i>
+                            <h3 class="stat-number">72%</h3>
+                            <p>improvement in outcomes with personalized learning</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="stat-card card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-briefcase text-warning"></i>
+                            <h3 class="stat-number">94%</h3>
+                            <p>of employers prefer graduates with practical experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Methodology Comparison</h2>
+            
+            <div class="table-responsive">
+                <table class="table table-bordered comparison-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Methodology</th>
+                            <th scope="col">Best For</th>
+                            <th scope="col">Flexibility</th>
+                            <th scope="col">Cost Efficiency</th>
+                            <th scope="col">Implementation Complexity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Blended Learning</td>
+                            <td>Diverse student populations</td>
+                            <td>High</td>
+                            <td>Medium</td>
+                            <td>Medium</td>
+                        </tr>
+                        <tr>
+                            <td>Technology-Driven</td>
+                            <td>Digital natives, remote students</td>
+                            <td>Very High</td>
+                            <td>Low (long-term)</td>
+                            <td>High</td>
+                        </tr>
+                        <tr>
+                            <td>Competency-Based</td>
+                            <td>Working professionals, fast learners</td>
+                            <td>Very High</td>
+                            <td>High</td>
+                            <td>High</td>
+                        </tr>
+                        <tr>
+                            <td>Experiential Learning</td>
+                            <td>Career-focused students</td>
+                            <td>Medium</td>
+                            <td>Medium</td>
+                            <td>Medium</td>
+                        </tr>
+                        <tr>
+                            <td>Personalized Learning</td>
+                            <td>Students with diverse learning needs</td>
+                            <td>High</td>
+                            <td>Low (for institutions)</td>
+                            <td>High</td>
+                        </tr>
+                        <tr>
+                            <td>Microcredentials</td>
+                            <td>Career changers, skill builders</td>
+                            <td>Very High</td>
+                            <td>High</td>
+                            <td>Low-Medium</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 bg-white shadow-sm rounded h-100">
+                        <h4 class="mb-3"><i class="bi bi-check-circle text-success me-2"></i> Key Recommendations</h4>
+                        <ul>
+                            <li>Combine methodologies for balanced approach</li>
+                            <li>Prioritize accessibility and equity</li>
+                            <li>Invest in faculty training and support</li>
+                            <li>Maintain human connections in digital environments</li>
+                            <li>Regularly evaluate effectiveness and student outcomes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 bg-white shadow-sm rounded h-100">
+                        <h4 class="mb-3"><i class="bi bi-graph-up text-primary me-2"></i> Future Trends</h4>
+                        <ul>
+                            <li>AI-powered adaptive learning systems</li>
+                            <li>Virtual reality for immersive education</li>
+                            <li>Blockchain for credential verification</li>
+                            <li>Global collaborative projects</li>
+                            <li>Increased focus on mental health support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- modal -->
+     <div class="text-center">
+     <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@getbootstrap">Any Queries?</button>
+  </div>
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Student Information </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Student Name:</label>
+            <input type="text" class="form-control" >
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">College:</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Email:</label>
+            <input type="text" class="form-control" id="recipient-name">
+          </div>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Description:</label>
+            <textarea class="form-control" id="message-text"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script> 
+
+ 
+                
+
+
+   
+
+    
+</body>
+</html>

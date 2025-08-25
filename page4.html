@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Illness & Career Rectification - Modern Career Analysis</title>
+    <link href="../bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+    <style>
+        :root {
+            --primary-color: #1a4e8e;
+            --secondary-color: #152a75;
+            --accent-color: #2e7d32;
+            --dark-color: #333;
+            --light-bg: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-color);
+            background-color: #fff;
+            line-height: 1.6;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), #0d3a6d);
+            color: white;
+            padding: 5rem 0;
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 700px;
+            background:linear-gradient(rgba(64, 82, 100, 0.9), rgba(44, 62, 80, 0.8)),
+             url('../section_clg/images/c5.jpeg');
+            background-size: cover;
+            background-position: bottom;
+        }
+        
+        .problem-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            background: linear-gradient(135deg, #ffffff, #f8f9fa);
+        }
+        
+        .solution-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            background: linear-gradient(135deg, #ffffff, #f8f9fa);
+        }
+        
+        .problem-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+        
+        .solution-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+        
+        /* .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem; */
+        /* } */
+        
+        .problem-card .card-icon {
+            color: #dc3545;
+        }
+        
+        .solution-card .card-icon {
+            color: var(--accent-color);
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(243,168,0,0.1), rgba(26,78,142,0.1));
+            border-left: 4px solid var(--secondary-color);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 25px 0;
+        }
+        
+        .badge-custom {
+            background-color: var(--accent-color);
+            font-weight: 500;
+            padding: 0.5em 0.8em;
+        }
+        
+        .side-business-card {
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            transition: all 0.3s;
+            height: 100%;
+        }
+        
+        .side-business-card:hover {
+            border-color: var(--primary-color);
+            background-color: rgba(26,78,142,0.03);
+        }
+        
+        .rectification-step {
+            border-left: 3px solid var(--accent-color);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stats-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .stats-label {
+            font-size: 1rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, var(--primary-color), #0d3a6d);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 4rem;
+        }
+        
+        .nav-pills .nav-link.active {
+            background-color: var(--secondary-color);
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .nav-pills .nav-link {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+        
+        .quote {
+            font-style: italic;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .quote::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: -10px;
+            font-size: 3rem;
+            color: rgba(0,0,0,0.1);
+            font-family: Georgia, serif;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container position-relative">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold">Job Illness & Career Rectification</h1>
+                    <p class="lead">Understanding career dissatisfaction and practical solutions for modern graduates</p>
+                    <div class="d-flex gap-2 mt-4">
+                        <span class="badge bg-light text-dark fs-6 p-2">Career Dissatisfaction</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Education Gap</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Rectification</span>
+                        <span class="badge bg-light text-dark fs-6 p-2">Career Solutions</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center d-none d-md-block">
+                    <i class="bi bi-clipboard2-pulse" style="font-size: 8rem; opacity: 0.8;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- What is Job Illness? -->
+        <section class="mb-5">
+            <div class="row">
+                <div class="col-md-8">
+                    <h2 class="section-title">What is Job Illness?</h2>
+                    <p class="lead">"Job illness" refers to the frustration, lack of growth, dissatisfaction, low income, or job instability that many people face after graduation or during their job search.</p>
+                    
+                    <div class="highlight-box">
+                        <h3 class="mb-3"><i class="bi bi-exclamation-triangle me-2"></i>Common Causes of Job Illness</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul>
+                                    <li>Mismatch between education and job role</li>
+                                    <li>Low salaries despite qualifications</li>
+                                    <li>Lack of career growth opportunities</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul>
+                                    <li>Mental stress from overwork</li>
+                                    <li>Poor work-life balance</li>
+                                    <li>Underemployment or joblessness after graduation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="quote my-4">
+                        "I spent 4 years studying engineering, only to get a job that pays ₹15,000/month and uses none of the skills I learned."
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-center mb-4">Job Illness Symptoms</h5>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-emoji-frown fs-1 text-danger me-3"></i>
+                                <div>
+                                    <h6>Chronic Dissatisfaction</h6>
+                                    <p class="small mb-0">Feeling unfulfilled despite having a job</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-cash-coin fs-1 text-danger me-3"></i>
+                                <div>
+                                    <h6>Financial Frustration</h6>
+                                    <p class="small mb-0">Salary not meeting expectations</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-graph-down fs-1 text-danger me-3"></i>
+                                <div>
+                                    <h6>Stagnation</h6>
+                                    <p class="small mb-0">No growth or skill development</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-heartbreak fs-1 text-danger me-3"></i>
+                                <div>
+                                    <h6>Burnout</h6>
+                                    <p class="small mb-0">Mental exhaustion from work</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Students Feel Cheated After College -->
+        <section class="mb-5">
+            <h2 class="section-title">Why Students Feel Cheated After College?</h2>
+            
+            <div class="row g-4 mb-5">
+                <!-- False Promises -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="problem-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-chat-square-quote"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">False Promises</h5>
+                            <p class="card-text">Colleges advertise "100% placement" but deliver low-paying jobs or irrelevant positions.</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Showcase only top placements
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Offer salaries as low as ₹10K-₹15K
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Inadequate placement training
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Not Industry-Ready -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="problem-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-journal-x"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Not Industry-Ready</h5>
+                            <p class="card-text">Graduates lack practical skills needed in the workplace.</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Focus on theory over practice
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>No resume or interview training
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Soft skills never taught
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Job Market Reality -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="problem-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-people"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Job Market Reality</h5>
+                            <p class="card-text">Too many graduates competing for limited positions.</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Lakhs of students graduate yearly
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Companies prefer experienced hires
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Tier-1 colleges get priority
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lack of Guidance -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="problem-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-signpost"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Lack of Guidance</h5>
+                            <p class="card-text">Students choose paths without understanding career options.</p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>No career counseling
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Limited exposure to options
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-x-circle-fill text-danger me-2"></i>Realization comes too late
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prevention Strategies -->
+        <section class="mb-5">
+            <h2 class="section-title">How to Prevent Job Illness</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="solution-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-calendar2-range"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Start Early (From 2nd Year)</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Learn in-demand skills (Web Dev, Python, Data Analytics)
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Build projects and GitHub portfolio
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Create LinkedIn profile
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <div class="solution-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-search"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Beyond College Placement</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Register on job portals (Naukri, Internshala)
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Apply to startups and freelance gigs
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Attend off-campus drives
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <div class="solution-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-graph-up"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Track Your Progress</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Create skill checklist
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Set monthly goals
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Regular resume updates
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <div class="solution-card card h-100">
+                        <div class="card-body p-4">
+                            <div class="card-icon">
+                                <i class="bi bi-people"></i>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">Network & Community</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Join job groups (Telegram/WhatsApp)
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Connect with HRs on LinkedIn
+                                </li>
+                                <li class="list-group-item border-0 px-0 py-1">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>Seek alumni feedback
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Side Businesses -->
+        <section class="mb-5">
+            <h2 class="section-title">Trending Side Businesses Among Graduates</h2>
+            <p class="lead mb-4">Many graduates are turning to side businesses to supplement income or replace unsatisfying jobs</p>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-palette me-2 text-primary"></i>Freelancing</h5>
+                            <p class="card-text">Graphic design, writing, programming via platforms like Fiverr, Upwork</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">Flexible hours</span>
+                                <span class="badge bg-light text-dark me-2">Portfolio building</span>
+                                <span class="badge bg-light text-dark">Global clients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-youtube me-2 text-danger"></i>Content Creation</h5>
+                            <p class="card-text">YouTube channels, blogs, and social media content earning via ads and sponsorships</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">Passion monetization</span>
+                                <span class="badge bg-light text-dark me-2">Personal branding</span>
+                                <span class="badge bg-light text-dark">Creative outlet</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-cart me-2 text-success"></i>E-commerce</h5>
+                            <p class="card-text">Dropshipping, handmade products, reselling via Shopify, Etsy, Amazon</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">Low startup cost</span>
+                                <span class="badge bg-light text-dark me-2">24/7 business</span>
+                                <span class="badge bg-light text-dark">Scalability</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-mortarboard me-2 text-info"></i>Tutoring</h5>
+                            <p class="card-text">Teaching school/college subjects or competitive exam prep (online/offline)</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">Knowledge sharing</span>
+                                <span class="badge bg-light text-dark me-2">Flexible schedule</span>
+                                <span class="badge bg-light text-dark">High demand</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-phone me-2 text-warning"></i>App Development</h5>
+                            <p class="card-text">Building and selling mobile apps or games on Play Store/App Store</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">Passive income</span>
+                                <span class="badge bg-light text-dark me-2">Skill utilization</span>
+                                <span class="badge bg-light text-dark">Global reach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="side-business-card card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-megaphone me-2 text-primary"></i>Digital Marketing</h5>
+                            <p class="card-text">Helping businesses with social media, SEO, and ad campaigns</p>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-2 mb-2">High demand</span>
+                                <span class="badge bg-light text-dark me-2">Remote work</span>
+                                <span class="badge bg-light text-dark">Creative analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rectification Methods -->
+        <section class="mb-5">
+            <h2 class="section-title">Career Rectification Methods</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-header bg-white">
+                            <h5 class="card-title fw-bold text-danger"><i class="bi bi-arrow-repeat me-2"></i>Current Practices</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-lightning me-2"></i>Upskilling</h6>
+                                <p>Learning trending tools (AI, Full-Stack, Cloud) through certifications and bootcamps</p>
+                            </div>
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-signpost-split me-2"></i>Career Switching</h6>
+                                <p>Moving to different domains like IT, design, or management roles</p>
+                            </div>
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-briefcase me-2"></i>Internships & Projects</h6>
+                                <p>Building experience through internships and real-world projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-header bg-white">
+                            <h5 class="card-title fw-bold text-success"><i class="bi bi-lightbulb me-2"></i>Recommended Approaches</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-map me-2"></i>Career Mapping</h6>
+                                <p>Personalized guidance from 1st year with skill tracking dashboards</p>
+                            </div>
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-chat-left-text me-2"></i>Soft Skill Development</h6>
+                                <p>Communication, leadership, and professional etiquette training</p>
+                            </div>
+                            <div class="rectification-step">
+                                <h6><i class="bi bi-robot me-2"></i>AI-Based Guidance</h6>
+                                <p>Personalized career suggestions using AI tools and platforms</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Government Support -->
+        <section class="mb-5">
+            <h2 class="section-title">Government Support for Career Rectification</h2>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Initiative</th>
+                            <th>How It Helps</th>
+                            <th>Beneficiaries</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Skill India Mission</td>
+                            <td>Free/low-cost training in technical and soft skills</td>
+                            <td>All graduates</td>
+                        </tr>
+                        <tr>
+                            <td>Startup India</td>
+                            <td>Resources and funding for student entrepreneurs</td>
+                            <td>Aspiring entrepreneurs</td>
+                        </tr>
+                        <tr>
+                            <td>Digital India Program</td>
+                            <td>Promotes digital literacy and job readiness</td>
+                            <td>Tech aspirants</td>
+                        </tr>
+                        <tr>
+                            <td>PM Kaushal Vikas Yojana</td>
+                            <td>Certification-based skill training</td>
+                            <td>Skill seekers</td>
+                        </tr>
+                        <tr>
+                            <td>AICTE Internship Portal</td>
+                            <td>Official internship listing for all students</td>
+                            <td>College students</td>
+                        </tr>
+                        <tr>
+                            <td>Stand-Up India/MUDRA Loans</td>
+                            <td>Financial help for self-employment and small businesses</td>
+                            <td>Small business owners</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <!-- modal -->
+    <div class="text-center">
+     <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@getbootstrap">Any Queries?</button>
+  </div>
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Query Info </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label"> Name:</label>
+            <input type="text" class="form-control" >
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">mobileno:</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Enquiry about:</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">Email:</label>
+            <input type="text" class="form-control" id="recipient-name">
+          </div>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Description:</label>
+            <textarea class="form-control" id="message-text"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
